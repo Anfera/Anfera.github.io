@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-    <meta property="og:title" content="Andres Ramirez-Jaime | AI/ML Research Scientist, Chan Zuckerberg Biohub">
-    <meta property="og:description" content="AI/ML Research Scientist at the Chan Zuckerberg Biohub working on inverse problems & machine learning for cryoEM/cryoET. Ph.D. (University of Delaware); Apple and Vertex experience.">
+    <meta property="og:title" content="Andres Ramirez-Jaime | AI/ML Research Scientist">
+    <meta property="og:description" content="AI/ML research scientist working on generative models, 3D computer vision, and inverse problems. Currently at the Chan Zuckerberg Biohub; previously Apple and Vertex Pharmaceuticals. Ph.D., University of Delaware.">
     <meta property="og:image" content="https://anfera.github.io/profile.jpg"> 
     <meta property="og:url" content="https://anfera.github.io">
     <meta name="twitter:card" content="summary_large_image">
@@ -10,7 +10,7 @@
     
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Andres Ramirez-Jaime | AI/ML Research Scientist, Chan Zuckerberg Biohub</title>
+    <title>Andres Ramirez-Jaime | AI/ML Research Scientist</title>
     
     <script src="https://cdn.tailwindcss.com"></script>
     
@@ -70,6 +70,7 @@
                 <div class="text-xl font-bold gradient-text tracking-tight">ARJ</div>
                 <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-600">
                     <a href="#about" class="hover:text-primary transition">About</a>
+                    <a href="#focus" class="hover:text-primary transition">Focus</a>
                     <a href="#experience" class="hover:text-primary transition">Experience</a>
                     <a href="#education" class="hover:text-primary transition">Education</a>
                     <a href="#datasets" class="hover:text-primary transition">Datasets</a>
@@ -89,6 +90,7 @@
             <div id="mobileMenu" class="md:hidden hidden pb-4">
                 <div class="mt-2 bg-white/95 border border-slate-200 rounded-2xl shadow-lg p-4 space-y-2 text-sm font-semibold text-slate-700">
                     <a href="#about" class="block py-2 px-3 rounded-lg hover:bg-slate-100 transition">About</a>
+                    <a href="#focus" class="block py-2 px-3 rounded-lg hover:bg-slate-100 transition">Focus</a>
                     <a href="#experience" class="block py-2 px-3 rounded-lg hover:bg-slate-100 transition">Experience</a>
                     <a href="#education" class="block py-2 px-3 rounded-lg hover:bg-slate-100 transition">Education</a>
                     <a href="#datasets" class="block py-2 px-3 rounded-lg hover:bg-slate-100 transition">Datasets</a>
@@ -130,19 +132,24 @@
                             Ph.D. in Electrical & Computer Engineering, University of Delaware
                         </p>
                         <p class="text-slate-500 text-sm">
-                            Generative/reconstructive ML for computational imaging & perception (diffusion models, transformers) across cryoEM/cryoET, 3D LiDAR, hyperspectral remote sensing, and gigapixel pathology.
+                            Generative models, 3D computer vision, and inverse problems &mdash; across microscopy, satellite LiDAR, digital pathology, and large language models.
                         </p>
                     </div>
 
                     <p class="text-slate-600 mb-8 leading-relaxed text-base md:text-lg">
-                        AI/ML Research Scientist at the <strong class="text-slate-900">Chan Zuckerberg Biohub</strong>, working on machine learning and computational methods for cryoET. My Ph.D. at the University of Delaware focused on generative and multimodal ML for computational imaging &mdash; diffusion/transformer pipelines for 3D LiDAR and hyperspectral sensing (NASA CASALS) and gigapixel pathology. Industry research experience at <strong class="text-slate-900">Apple</strong> (LLM tool-use: RAG, LoRA, evaluation suites) and <strong class="text-slate-900">Vertex Pharmaceuticals</strong> (semantic segmentation for whole-slide imaging); I design reproducible data -> training -> evaluation workflows for large-scale experiments.
+                        I'm an AI/ML research scientist working on generative models, 3D computer vision, and inverse problems. At the <strong class="text-slate-900">Chan Zuckerberg Biohub</strong> I develop deep learning methods for 3D microscopy. My Ph.D. at the University of Delaware focused on diffusion and transformer models for 3D satellite LiDAR (NASA CASALS). In industry, I worked on LLM tool use at <strong class="text-slate-900">Apple</strong> and on segmentation of gigapixel pathology images at <strong class="text-slate-900">Vertex Pharmaceuticals</strong>.
                     </p>
 
                     <div class="flex flex-col sm:flex-row items-center gap-6 justify-center md:justify-start">
                         <div class="flex flex-col items-center sm:items-start gap-1">
-                            <a href="resume.pdf" target="_blank" class="inline-flex items-center px-8 py-3 bg-slate-900 text-white font-medium rounded-lg hover:bg-slate-800 transition shadow-lg shadow-slate-200">
-                                <i class="fas fa-file-arrow-down mr-2"></i> Download CV
-                            </a>
+                            <div class="flex flex-wrap gap-3 justify-center sm:justify-start">
+                                <a href="resume_industry.pdf" target="_blank" class="inline-flex items-center px-6 py-3 bg-slate-900 text-white font-medium rounded-lg hover:bg-slate-800 transition shadow-lg shadow-slate-200">
+                                    <i class="fas fa-file-arrow-down mr-2"></i> Resume
+                                </a>
+                                <a href="resume.pdf" target="_blank" class="inline-flex items-center px-6 py-3 bg-white text-slate-900 font-medium rounded-lg border border-slate-300 hover:bg-slate-100 transition">
+                                    <i class="fas fa-file-lines mr-2"></i> Full CV
+                                </a>
+                            </div>
                             <span id="cv-updated" class="text-xs text-slate-400"></span>
                         </div>
 
@@ -167,10 +174,52 @@
         </div>
     </section>
 
+    <section id="focus" class="py-20 bg-slate-50">
+        <div class="max-w-5xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-12 flex items-center text-slate-900" data-aos="fade-right">
+                <span class="text-primary mr-3 text-2xl">01.</span> What I Work On
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="glass-card p-6 rounded-xl shadow-sm border border-slate-100" data-aos="fade-up">
+                    <div class="w-12 h-12 rounded-full bg-blue-50 text-primary flex items-center justify-center text-xl mb-4">
+                        <i class="fas fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Generative Models &amp; Inverse Problems</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-3">Diffusion models, transformers, and GANs for recovering signals from incomplete or noisy measurements.</p>
+                    <p class="text-xs font-medium text-slate-400 uppercase tracking-wide">Biohub &middot; NASA CASALS</p>
+                </div>
+                <div class="glass-card p-6 rounded-xl shadow-sm border border-slate-100" data-aos="fade-up">
+                    <div class="w-12 h-12 rounded-full bg-emerald-50 text-secondary flex items-center justify-center text-xl mb-4">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">3D Vision &amp; Reconstruction</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-3">3D reconstruction, object detection, segmentation, and super-resolution on volumetric and gigapixel images.</p>
+                    <p class="text-xs font-medium text-slate-400 uppercase tracking-wide">Biohub &middot; NASA CASALS &middot; Vertex</p>
+                </div>
+                <div class="glass-card p-6 rounded-xl shadow-sm border border-slate-100" data-aos="fade-up">
+                    <div class="w-12 h-12 rounded-full bg-violet-50 text-violet-600 flex items-center justify-center text-xl mb-4">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Large-Scale Training &amp; GPU Performance</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-3">Multi-GPU training on HPC clusters with thousands of 3D volumes; custom CUDA and Triton kernels in PyTorch.</p>
+                    <p class="text-xs font-medium text-slate-400 uppercase tracking-wide">Biohub &middot; Apple</p>
+                </div>
+                <div class="glass-card p-6 rounded-xl shadow-sm border border-slate-100" data-aos="fade-up">
+                    <div class="w-12 h-12 rounded-full bg-amber-50 text-amber-600 flex items-center justify-center text-xl mb-4">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">LLMs &amp; Evaluation</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-3">LoRA fine-tuning, retrieval-augmented generation, and evaluation-suite design for tool-using LLMs.</p>
+                    <p class="text-xs font-medium text-slate-400 uppercase tracking-wide">Apple</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section id="experience" class="py-20 bg-white">
         <div class="max-w-5xl mx-auto px-4">
             <h2 class="text-3xl font-bold mb-12 flex items-center text-slate-900" data-aos="fade-right">
-                <span class="text-primary mr-3 text-2xl">01.</span> Experience
+                <span class="text-primary mr-3 text-2xl">02.</span> Experience
             </h2>
 
             <div class="space-y-12">
@@ -182,7 +231,7 @@
                         <span class="text-slate-500 font-mono text-sm bg-slate-100 px-2 py-1 rounded">Jul 2026 -- Present</span>
                     </div>
                     <div class="text-lg text-primary font-medium mb-4">AI/ML Research Scientist &mdash; Inverse Problems & Machine Learning</div>
-                    <p class="text-slate-600 leading-relaxed">Machine learning and computational methods for cryo-electron tomography (cryoET), including GPU-accelerated template matching with physics-based forward models, tomogram reconstruction with self-supervised deep learning, and simulation for benchmarking, with models trained on thousands of tomograms at once on multi-GPU HPC clusters.</p>
+                    <p class="text-slate-600 leading-relaxed">Self-supervised deep learning for 3D reconstruction and denoising of noisy volumetric imaging data (cryo-electron tomography), GPU-accelerated 3D object detection with physics-based forward models, and simulation for benchmarking. Models are trained on thousands of 3D volumes at once on multi-GPU HPC clusters, with custom CUDA/Triton kernels.</p>
                 </div>
 
                 <div class="relative pl-8 border-l-2 border-slate-200" data-aos="fade-up">
@@ -232,7 +281,7 @@
     <section id="education" class="py-20 bg-slate-50">
         <div class="max-w-5xl mx-auto px-4">
             <h2 class="text-3xl font-bold mb-12 flex items-center text-slate-900" data-aos="fade-right">
-                <span class="text-primary mr-3 text-2xl">02.</span> Education
+                <span class="text-primary mr-3 text-2xl">03.</span> Education
             </h2>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12">
@@ -264,7 +313,7 @@
     <section id="datasets" class="py-20 bg-white">
         <div class="max-w-5xl mx-auto px-4">
             <h2 class="text-3xl font-bold mb-12 flex items-center text-slate-900" data-aos="fade-right">
-                <span class="text-primary mr-3 text-2xl">03.</span> Datasets & Open Source
+                <span class="text-primary mr-3 text-2xl">04.</span> Datasets & Open Source
             </h2>
 
             <div class="glass-card p-6 rounded-xl shadow-sm border border-slate-100" data-aos="fade-up">
@@ -292,7 +341,7 @@
     <section id="publications" class="py-20 bg-white">
         <div class="max-w-5xl mx-auto px-4">
             <h2 class="text-3xl font-bold mb-12 flex items-center text-slate-900" data-aos="fade-right">
-                <span class="text-primary mr-3 text-2xl">04.</span> Publications
+                <span class="text-primary mr-3 text-2xl">05.</span> Publications
             </h2>
             
             <p class="text-slate-500 text-sm mb-8" data-aos="fade-up">A few selected works below. For the complete list, see Google Scholar.</p>

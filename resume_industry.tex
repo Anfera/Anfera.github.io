@@ -1,0 +1,131 @@
+\documentclass[letterpaper,10pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+% Font options
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+% Section formatting
+\titleformat{\section}{\Large\bfseries\scshape\raggedright}{}{0em}{}[\titlerule]
+% Ensure PDF is machine readable
+\pdfgentounicode=1
+% Custom commands
+\newcommand{\resumeItem}[1]{\item\small{#1}}
+\newcommand{\resumeSubheading}[4]{
+\vspace{-1pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{#3} & \textit{#4} \\
+  \end{tabular*}\vspace{-7pt}
+}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingList}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\begin{document}
+\begin{center}
+  \textbf{\Huge Andres Ramirez-Jaime} \\
+  \small
+  \href{tel:+16466459400}{+1 (646) 645-9400} $|$
+  \href{mailto:af.ramirez236@gmail.com}{af.ramirez236@gmail.com} $|$
+  \href{https://anfera.github.io/}{anfera.github.io} $|$
+  \href{https://github.com/Anfera}{github.com/Anfera} $|$
+  \href{https://scholar.google.com/citations?user=ZCrWcHEAAAAJ&hl=en}{Google Scholar} $|$
+  \href{https://www.linkedin.com/in/andres-ramirez-jaime}{linkedin.com/in/andres-ramirez-jaime}
+\end{center}
+
+\section{Summary}
+AI/ML research scientist working on generative models, 3D computer vision, and inverse problems, with experience across microscopy, satellite LiDAR, digital pathology, and large language models. Ph.D. in Electrical and Computer Engineering; \textbf{24} peer-reviewed papers; industry research at Apple and Vertex Pharmaceuticals.
+
+\section{Skills}
+\resumeSubHeadingList
+  \resumeItem{\textbullet\ \textbf{ML / Deep Learning}: PyTorch, TensorFlow; diffusion models, transformers, GANs, self-supervised learning; LLM fine-tuning (LoRA), retrieval-augmented generation (RAG); multimodal models.}
+  \resumeItem{\textbullet\ \textbf{Computer Vision / Imaging}: 3D reconstruction, object detection, semantic segmentation, super-resolution, denoising; physics-informed models for inverse problems; simulation and synthetic data.}
+  \resumeItem{\textbullet\ \textbf{Systems}: multi-GPU training on HPC clusters (Slurm, A100/H100/H200); custom GPU kernels (CUDA, Triton); large-scale data pipelines; evaluation and test-suite design.}
+  \resumeItem{\textbullet\ \textbf{Programming}: Python, C, MATLAB, Linux, Git. \textbf{Languages}: English (fluent), Spanish (native).}
+\resumeSubHeadingListEnd
+
+\section{Experience}
+\resumeSubHeadingList
+  \resumeSubheading
+      {Chan Zuckerberg Biohub}{Redwood City, CA, USA}
+      {AI/ML Research Scientist, Inverse Problems \& Machine Learning}{Jul 2026 -- Present}
+      \resumeSubHeadingList
+          \resumeItem{\textbullet\ Developing self-supervised deep learning methods for 3D reconstruction and denoising of noisy volumetric imaging data (cryo-electron tomography), including custom GPU kernels (CUDA, Triton) in PyTorch.}
+          \resumeItem{\textbullet\ Developing GPU-accelerated 3D object detection and localization in low signal-to-noise volumes, scoring candidates with a physics-based forward model of the imaging system.}
+          \resumeItem{\textbullet\ Building physics-based simulations with full ground truth to benchmark reconstruction and detection models.}
+          \resumeItem{\textbullet\ Training deep learning models on \textbf{thousands} of 3D volumes at once on multi-GPU HPC clusters (Slurm, H100/H200).}
+      \resumeSubHeadingListEnd
+
+  \resumeSubheading
+      {Apple Inc.}{Cupertino, CA, USA}
+      {Large Language Models and Generative AI Engineering Intern}{Jun 2024 -- Aug 2024}
+      \resumeSubHeadingList
+          \resumeItem{\textbullet\ Fine-tuned Apple Intelligence LLMs for tool use with curated datasets and LoRA adapters on up to \textbf{96 GPUs}; improved single-turn tool-selection accuracy from \textbf{61\%} to \textbf{90.2\%}.}
+          \resumeItem{\textbullet\ Built a retrieval-augmented generation (RAG) system grounded in the iPhone user manual that improved descriptions for \textbf{$\sim$85\%} of tools.}
+          \resumeItem{\textbullet\ Created evaluation suites of \textbf{$\sim$2,500} human-written conversations across \textbf{$\sim$80} tools; reduced tool hallucinations from \textbf{$\sim$3\%} to \textbf{0\%} on internal tests.}
+          \resumeItem{\textbullet\ Sped up the training and evaluation pipeline from \textbf{1} to \textbf{$>$4} iterations per day.}
+      \resumeSubHeadingListEnd
+
+  \resumeSubheading
+      {Vertex Pharmaceuticals}{San Diego, CA, USA}
+      {Computer Vision and Machine Learning Engineer}{Jun 2023 -- Aug 2023}
+      \resumeSubHeadingList
+          \resumeItem{\textbullet\ Built a U-Net semantic segmentation model for gigapixel pathology images (\textbf{$>$90\%} accuracy), replacing outsourced processing with \textbf{$\sim$15 min} in-house inference and avoiding up to \textbf{\$600k/year} in external spend.}
+          \resumeItem{\textbullet\ Automated segmentation and morphology measurement of kidney organoids in whole-slide images with \textbf{$<$3\%} error.}
+      \resumeSubHeadingListEnd
+
+  \resumeSubheading
+      {University of Delaware (NASA CASALS Project)}{Newark, DE, USA}
+      {Research Assistant / Visiting Scholar}{Jul 2021 -- Jun 2026}
+      \resumeSubHeadingList
+          \resumeItem{\textbullet\ Led research on diffusion models, transformers, and GANs for 3D satellite LiDAR and hyperspectral imaging; reached \textbf{$<$1 m} error on terrain and canopy height maps from only \textbf{$\sim$25\%} of the measurements.}
+          \resumeItem{\textbullet\ Built end-to-end pipelines (data processing, training, evaluation) on \textbf{$\sim$60 GB} of 3D data; released a public benchmark dataset on Hugging Face.}
+          \resumeItem{\textbullet\ Published \textbf{24} peer-reviewed papers (\textbf{9} first-author); co-wrote funded proposals with NASA and NSF; mentored 3 graduate students.}
+      \resumeSubHeadingListEnd
+
+  \resumeSubheading
+      {University of La Sabana}{Chia, Colombia}
+      {Mechanical Engineering Professor}{Jan 2018 -- Dec 2021}
+      \resumeSubHeadingList
+          \resumeItem{\textbullet\ Designed embedded control (C, LabVIEW) for a mechanical ventilator deployed in \textbf{400+} units during COVID-19, supporting regulatory approval; led a RoboCup 2019 team to the Community Shield final.}
+          \resumeItem{\textbullet\ Taught programming, robotics, control, and machine learning; supervised 12 undergraduate theses.}
+      \resumeSubHeadingListEnd
+\resumeSubHeadingListEnd
+
+\section{Education}
+\resumeSubHeadingList
+  \resumeItem{\textbullet\ \textbf{Ph.D., Electrical and Computer Engineering}, University of Delaware, 2026 (GPA 3.95). Doctoral Fellowship for Excellence; ECE Signal Processing Award.}
+  \resumeItem{\textbullet\ \textbf{M.S., Computer and Electronic Engineering} (\textit{Cum Laude}), University of Los Andes, 2016. \textbf{B.S., Electronic Engineering}, University of Los Andes, 2013.}
+\resumeSubHeadingListEnd
+
+\section{Selected Publications}
+\resumeSubHeadingList
+  \resumeItem{\textbullet\ Diffusion-Based Joint Recovery, Denoising, and Super-Resolution of Compressed-Sensing Satellite LiDAR Data. \textit{IEEE Transactions on Computational Imaging}, 2026 (accepted).}
+  \resumeItem{\textbullet\ Super-Resolved 3D Satellite Lidar Imaging of Earth Via Generative Diffusion Models. \textit{IEEE Transactions on Geoscience and Remote Sensing}, 2025.}
+  \resumeItem{\textbullet\ HyperHeight LiDAR Compressive Sampling and Machine Learning Reconstruction of Forested Landscapes. \textit{IEEE Transactions on Geoscience and Remote Sensing}, 2024.}
+  \resumeItem{\textbullet\ Invited talk: ``High-Altitude Earth Observation with Diffusion Models for Satellite LiDAR Reconstruction.'' Electronic Imaging, 2025.}
+  \resumeItem{\textbullet\ Full list on \href{https://scholar.google.com/citations?user=ZCrWcHEAAAAJ&hl=en}{Google Scholar}.}
+\resumeSubHeadingListEnd
+
+\end{document}
