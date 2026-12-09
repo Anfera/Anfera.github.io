@@ -16,3 +16,7 @@
 *.nav
 *.snm
 *.vrb
+
+# Tailored resumes (kept local, not published)
+resume_google.tex
+resume_google.pdf
