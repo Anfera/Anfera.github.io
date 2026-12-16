@@ -17,6 +17,8 @@
 *.snm
 *.vrb
 
-# Tailored resumes (kept local, not published)
-resume_google.tex
-resume_google.pdf
+# Local build variants
+resume_*.tex
+resume_*.pdf
+!resume_industry.tex
+!resume_industry.pdf
