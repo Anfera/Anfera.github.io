@@ -4,6 +4,7 @@
     <meta property="og:title" content="Andres Ramirez-Jaime | AI/ML Research Scientist">
     <meta property="og:description" content="AI/ML research scientist working on generative models, 3D computer vision, and inverse problems. Currently at the Chan Zuckerberg Biohub; previously Apple and Vertex Pharmaceuticals. Ph.D., University of Delaware.">
     <meta property="og:image" content="https://anfera.github.io/profile.jpg"> 
+    <meta name="description" content="AI/ML research scientist working on generative models, 3D computer vision, and inverse problems. Currently at the Chan Zuckerberg Biohub; previously Apple and Vertex Pharmaceuticals. Ph.D., University of Delaware.">
     <meta property="og:url" content="https://anfera.github.io">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="google-site-verification" content="V0y6NNIYHY1Hb7iEM2BGSL92sx-XjyuaVfLBbASb-7o" />
@@ -137,7 +138,7 @@
                     </div>
 
                     <p class="text-slate-600 mb-8 leading-relaxed text-base md:text-lg">
-                        I'm an AI/ML research scientist working on generative models, 3D computer vision, and inverse problems. At the <strong class="text-slate-900">Chan Zuckerberg Biohub</strong> I develop deep learning methods for 3D microscopy. My Ph.D. at the University of Delaware focused on diffusion and transformer models for 3D satellite LiDAR (NASA CASALS). In industry, I worked on LLM tool use at <strong class="text-slate-900">Apple</strong> and on segmentation of gigapixel pathology images at <strong class="text-slate-900">Vertex Pharmaceuticals</strong>.
+                        I'm an AI/ML research scientist working on generative models, 3D computer vision, and inverse problems. At the <strong class="text-slate-900">Chan Zuckerberg Biohub</strong> I work on self-supervised 3D vision foundation models for microscopy. My Ph.D. at the University of Delaware focused on diffusion and transformer models for 3D satellite LiDAR (NASA CASALS). In industry, I worked on LLM tool use at <strong class="text-slate-900">Apple</strong> and on segmentation of gigapixel pathology images at <strong class="text-slate-900">Vertex Pharmaceuticals</strong>.
                     </p>
 
                     <div class="flex flex-col sm:flex-row items-center gap-6 justify-center md:justify-start">
@@ -201,7 +202,7 @@
                         <i class="fas fa-microchip"></i>
                     </div>
                     <h3 class="text-lg font-bold text-slate-900 mb-2">Large-Scale Training &amp; GPU Performance</h3>
-                    <p class="text-slate-600 text-sm leading-relaxed mb-3">Multi-GPU training on HPC clusters with thousands of 3D volumes; custom CUDA and Triton kernels in PyTorch.</p>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-3">Distributed multi-GPU training on HPC clusters with data streamed from cloud storage; custom CUDA and Triton kernels in PyTorch.</p>
                     <p class="text-xs font-medium text-slate-400 uppercase tracking-wide">Biohub &middot; Apple</p>
                 </div>
                 <div class="glass-card p-6 rounded-xl shadow-sm border border-slate-100" data-aos="fade-up">
@@ -228,37 +229,53 @@
                     <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-primary ring-4 ring-white"></div>
                     <div class="flex flex-col sm:flex-row justify-between mb-2">
                         <h3 class="text-2xl font-bold text-slate-800">Chan Zuckerberg Biohub</h3>
-                        <span class="text-slate-500 font-mono text-sm bg-slate-100 px-2 py-1 rounded">Jul 2026 -- Present</span>
+                        <span class="text-slate-500 font-mono text-sm bg-slate-100 px-2 py-1 rounded">Jul 2026 &ndash; Present</span>
                     </div>
                     <div class="text-lg text-primary font-medium mb-4">AI/ML Research Scientist &mdash; Inverse Problems & Machine Learning</div>
-                    <p class="text-slate-600 leading-relaxed">Self-supervised deep learning for 3D reconstruction and denoising of noisy volumetric imaging data (cryo-electron tomography), GPU-accelerated 3D object detection with physics-based forward models, and simulation for benchmarking. Models are trained on thousands of 3D volumes at once on multi-GPU HPC clusters, with custom CUDA/Triton kernels.</p>
+                    <p class="text-slate-600 leading-relaxed">Self-supervised 3D vision foundation models for noisy volumetric imaging data (cryo-electron tomography), GPU-accelerated 3D object detection with physics-based forward models, and simulation for benchmarking.</p>
+                    <ul class="mt-4 space-y-2 list-disc pl-5 text-slate-600 leading-relaxed marker:text-primary">
+                        <li>Built the distributed pretraining pipeline for a self-supervised 3D vision foundation model: one network trained on <strong class="text-slate-800">232</strong> tilt series from <strong class="text-slate-800">6</strong> public datasets on <strong class="text-slate-800">8 H200 GPUs</strong>, with data streamed from S3 and preemption-safe resume.</li>
+                        <li>Implemented DINO self-distillation (EMA teacher, prototype head) on per-voxel embeddings and ablated it against a contrastive (InfoNCE) baseline with frozen-feature linear probes.</li>
+                        <li>Wrote a custom Triton GPU kernel for depthwise 3D convolution, <strong class="text-slate-800">7&ndash;9&times;</strong> faster than PyTorch's built-in implementation, cutting time per training step from <strong class="text-slate-800">5.9 s</strong> to <strong class="text-slate-800">2.7 s</strong>.</li>
+                        <li>Reduced training-data storage <strong class="text-slate-800">28&times;</strong> with no measurable change in validation metrics, and built a rolling cache so the training set can exceed local storage.</li>
+                        <li>Benchmarked the pretrained model against a published cryo-electron tomography foundation model and supervised baselines trained on 4, 8, and 16 labeled tomograms.</li>
+                    </ul>
                 </div>
 
                 <div class="relative pl-8 border-l-2 border-slate-200" data-aos="fade-up">
                     <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-violet-500 ring-4 ring-white"></div>
                     <div class="flex flex-col sm:flex-row justify-between mb-2">
                         <h3 class="text-2xl font-bold text-slate-800">Apple Inc.</h3>
-                        <span class="text-slate-500 font-mono text-sm bg-slate-100 px-2 py-1 rounded">Jun 2024 -- Aug 2024</span>
+                        <span class="text-slate-500 font-mono text-sm bg-slate-100 px-2 py-1 rounded">Jun 2024 &ndash; Aug 2024</span>
                     </div>
                     <div class="text-lg text-violet-600 font-medium mb-4">Large Language Models and Generative AI Engineering Intern</div>
                     <p class="text-slate-600 leading-relaxed">LLM tool-use for Apple Intelligence &mdash; retrieval-augmented generation, LoRA fine-tuning, and large-scale evaluation and test-suite design.</p>
+                    <ul class="mt-4 space-y-2 list-disc pl-5 text-slate-600 leading-relaxed marker:text-primary">
+                        <li>Fine-tuned Apple Intelligence LLMs for tool use with LoRA adapters on up to <strong class="text-slate-800">96 GPUs</strong>, improving single-turn tool-selection accuracy from <strong class="text-slate-800">61%</strong> to <strong class="text-slate-800">90.2%</strong>.</li>
+                        <li>Built a retrieval-augmented generation (RAG) system grounded in the iPhone user manual that improved descriptions for <strong class="text-slate-800">~85%</strong> of tools.</li>
+                        <li>Created evaluation suites of <strong class="text-slate-800">~2,500</strong> human-written conversations across <strong class="text-slate-800">~80</strong> tools; reduced tool hallucinations from <strong class="text-slate-800">~3%</strong> to <strong class="text-slate-800">0%</strong> on internal tests.</li>
+                    </ul>
                 </div>
 
                 <div class="relative pl-8 border-l-2 border-slate-200" data-aos="fade-up">
                     <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-secondary ring-4 ring-white"></div>
                     <div class="flex flex-col sm:flex-row justify-between mb-2">
                         <h3 class="text-2xl font-bold text-slate-800">Vertex Pharmaceuticals</h3>
-                        <span class="text-slate-500 font-mono text-sm bg-slate-100 px-2 py-1 rounded">Jun 2023 -- Aug 2023</span>
+                        <span class="text-slate-500 font-mono text-sm bg-slate-100 px-2 py-1 rounded">Jun 2023 &ndash; Aug 2023</span>
                     </div>
-                    <div class="text-lg text-secondary font-medium mb-4">Computer Vision and Machine Learning Engineer</div>
+                    <div class="text-lg text-secondary font-medium mb-4">Computer Vision and Machine Learning Engineering Intern</div>
                     <p class="text-slate-600 leading-relaxed">U-Net semantic segmentation of gigapixel whole-slide pathology, supporting early drug-discovery programs (IPF, ADPKD).</p>
+                    <ul class="mt-4 space-y-2 list-disc pl-5 text-slate-600 leading-relaxed marker:text-primary">
+                        <li>Built a U-Net semantic segmentation model for gigapixel pathology images (<strong class="text-slate-800">&gt;90%</strong> accuracy), replacing outsourced processing with <strong class="text-slate-800">~15 min</strong> in-house inference and avoiding up to <strong class="text-slate-800">$600k/year</strong> in external spend.</li>
+                        <li>Automated segmentation and morphology measurement of kidney organoids in whole-slide images with <strong class="text-slate-800">&lt;3%</strong> error.</li>
+                    </ul>
                 </div>
 
                 <div class="relative pl-8 border-l-2 border-slate-200" data-aos="fade-up">
                     <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-400 ring-4 ring-white"></div>
                     <div class="flex flex-col sm:flex-row justify-between mb-2">
                         <h3 class="text-2xl font-bold text-slate-800">University of Delaware</h3>
-                        <span class="text-slate-500 font-mono text-sm bg-slate-100 px-2 py-1 rounded">Jul 2021 -- Jun 2026</span>
+                        <span class="text-slate-500 font-mono text-sm bg-slate-100 px-2 py-1 rounded">Jul 2021 &ndash; Jun 2026</span>
                     </div>
                     <div class="text-lg text-slate-700 font-medium mb-4">Research &amp; Teaching Assistant / Visiting Scholar (NASA CASALS)</div>
                     <p class="text-slate-600 leading-relaxed">Lead generative and multimodal ML (diffusion models, transformers, GANs) for satellite LiDAR and hyperspectral remote sensing. Designed the HyperHeight Data Cube (HHDC) representation and a 3D convolutional autoencoder for compressed satellite-LiDAR reconstruction.</p>
@@ -268,7 +285,7 @@
                     <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-500 ring-4 ring-white"></div>
                     <div class="flex flex-col sm:flex-row justify-between mb-2">
                         <h3 class="text-2xl font-bold text-slate-800">University of La Sabana</h3>
-                        <span class="text-slate-500 font-mono text-sm bg-slate-100 px-2 py-1 rounded">Jan 2018 -- Dec 2021</span>
+                        <span class="text-slate-500 font-mono text-sm bg-slate-100 px-2 py-1 rounded">Jan 2018 &ndash; Dec 2021</span>
                     </div>
                     <div class="text-lg text-slate-700 font-medium mb-4">Mechanical Engineering Lecturer &mdash; Chia, Colombia</div>
                     <p class="text-slate-600 leading-relaxed">Taught courses in prototyping and manufacturing and supervised 12 undergraduate theses. Designed and programmed embedded control (C, LabVIEW) for the UNISABANA HERONS mechanical ventilator deployed in 400+ units during COVID-19, and led the robotics team to the RoboCup 2019 Community Shield final (runner-up).</p>

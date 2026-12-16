@@ -39,7 +39,7 @@ Python · PyTorch · TensorFlow · CUDA · Triton · Slurm/HPC · Transformers �
 - **Apple – LLM & Generative AI Intern (2024)**  
   Developed retrieval-augmented generation (RAG) pipelines, fine-tuned Apple Intelligence models, and designed evaluation/stress-testing frameworks for production LLMs.
 
-- **Vertex Pharmaceuticals – ML Engineer (2023)**  
+- **Vertex Pharmaceuticals – Computer Vision & ML Engineering Intern (2023)**  
   Built medical diagnostic segmentation models for kidney and pulmonary fibrosis imaging achieving >90% accuracy.
 
 - **University of Delaware – Research & Teaching Assistant (2022–2026)**  

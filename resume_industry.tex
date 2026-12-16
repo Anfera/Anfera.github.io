@@ -7,6 +7,7 @@
 \usepackage{verbatim}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Andres Ramirez-Jaime - Resume}, pdfauthor={Andres Ramirez-Jaime}}
 \usepackage{fancyhdr}
 \usepackage[english]{babel}
 \usepackage{tabularx}
@@ -46,8 +47,9 @@
 \begin{center}
   \textbf{\Huge Andres Ramirez-Jaime} \\
   \small
+  San Francisco Bay Area, CA (open to relocation, especially NYC) $|$
   \href{tel:+16466459400}{+1 (646) 645-9400} $|$
-  \href{mailto:af.ramirez236@gmail.com}{af.ramirez236@gmail.com} $|$
+  \href{mailto:af.ramirez236@gmail.com}{af.ramirez236@gmail.com} \\
   \href{https://anfera.github.io/}{anfera.github.io} $|$
   \href{https://github.com/Anfera}{github.com/Anfera} $|$
   \href{https://scholar.google.com/citations?user=ZCrWcHEAAAAJ&hl=en}{Google Scholar} $|$
@@ -55,13 +57,13 @@
 \end{center}
 
 \section{Summary}
-AI/ML research scientist at the Chan Zuckerberg Biohub working on generative models, 3D computer vision, and inverse problems, with experience across microscopy, satellite LiDAR, digital pathology, and large language models. Ph.D. in Electrical and Computer Engineering, with doctoral research on satellite LiDAR in collaboration with NASA Goddard Space Flight Center; \textbf{27} publications (\textbf{11} first-author), including 14 journal articles. Previous industry research at Apple and Vertex Pharmaceuticals.
+AI/ML research scientist working on computer vision and self-supervised learning. At the Chan Zuckerberg Biohub, building the multi-GPU pretraining pipeline for a 3D vision foundation model. Ph.D. in Electrical and Computer Engineering on diffusion models for 3D satellite LiDAR, in collaboration with NASA Goddard; \textbf{27} publications (\textbf{11} first-author). Internships at Apple (LLM fine-tuning) and Vertex Pharmaceuticals (medical image segmentation).
 
 \section{Skills}
 \resumeSubHeadingList
-  \resumeItem{\textbullet\ \textbf{ML / Deep Learning}: PyTorch, TensorFlow; diffusion models, transformers, GANs, self-supervised learning; LLM fine-tuning (LoRA), retrieval-augmented generation (RAG); multimodal models.}
+  \resumeItem{\textbullet\ \textbf{ML / Deep Learning}: PyTorch, TensorFlow; self-supervised pretraining (DINO self-distillation, contrastive learning), diffusion models, transformers, GANs; LLM fine-tuning (LoRA), retrieval-augmented generation (RAG); multimodal models.}
   \resumeItem{\textbullet\ \textbf{Computer Vision / Imaging}: 3D reconstruction, object detection, semantic segmentation, super-resolution, denoising; physics-informed models for inverse problems; simulation and synthetic data.}
-  \resumeItem{\textbullet\ \textbf{Systems}: multi-GPU training on HPC clusters (Slurm, A100/H100/H200); custom GPU kernels (CUDA, Triton); large-scale data pipelines; evaluation and test-suite design.}
+  \resumeItem{\textbullet\ \textbf{Systems}: distributed multi-GPU training on HPC clusters (torch.distributed, mixed precision; Slurm, A100/H100/H200); custom GPU kernels (CUDA, Triton); large-scale data pipelines (S3 streaming); evaluation and test-suite design.}
   \resumeItem{\textbullet\ \textbf{Programming}: Python, C, MATLAB, Linux, Git. \textbf{Languages}: English (fluent), Spanish (native).}
 \resumeSubHeadingListEnd
 
@@ -71,10 +73,13 @@ AI/ML research scientist at the Chan Zuckerberg Biohub working on generative mod
       {Chan Zuckerberg Biohub}{Redwood City, CA, USA}
       {AI/ML Research Scientist, Inverse Problems \& Machine Learning}{Jul 2026 -- Present}
       \resumeSubHeadingList
-          \resumeItem{\textbullet\ Developing self-supervised deep learning methods for 3D reconstruction and denoising of noisy volumetric imaging data (cryo-electron tomography), including custom GPU kernels (CUDA, Triton) in PyTorch.}
+          \resumeItem{\textbullet\ Built the distributed pretraining pipeline for a self-supervised 3D vision foundation model (cryo-electron tomography), trained on \textbf{232} tilt series from \textbf{6} public datasets on \textbf{8 H200 GPUs} with S3 data streaming and preemption-safe resume.}
+          \resumeItem{\textbullet\ Implemented DINO self-distillation (EMA teacher, prototype head) on per-voxel embeddings of a 3D denoising network; ablated against a contrastive (InfoNCE) baseline with frozen-feature linear probes (3D detection, segmentation).}
+          \resumeItem{\textbullet\ Wrote a custom Triton GPU kernel for depthwise 3D convolution that runs \textbf{7--9$\times$} faster than PyTorch's built-in implementation (forward and backward), cutting time per training step from \textbf{5.9 s} to \textbf{2.7 s}.}
+          \resumeItem{\textbullet\ Reduced training-data storage \textbf{28$\times$} (6.4 GB to 0.23 GB per series) with no measurable change in validation metrics, and built a rolling cache so the training set can exceed local storage.}
+          \resumeItem{\textbullet\ Benchmarked against a published foundation model and supervised baselines trained on 4, 8, and 16 labeled tomograms.}
           \resumeItem{\textbullet\ Developing GPU-accelerated 3D object detection and localization in low signal-to-noise volumes, scoring candidates with a physics-based forward model of the imaging system.}
           \resumeItem{\textbullet\ Building physics-based simulations with full ground truth to benchmark reconstruction and detection models, and working on processing for data from a new imaging instrument (laser phase plate).}
-          \resumeItem{\textbullet\ Training deep learning models on \textbf{thousands} of 3D volumes at once on multi-GPU HPC clusters (Slurm, H100/H200).}
       \resumeSubHeadingListEnd
 
   \resumeSubheading
@@ -89,7 +94,7 @@ AI/ML research scientist at the Chan Zuckerberg Biohub working on generative mod
 
   \resumeSubheading
       {Vertex Pharmaceuticals}{San Diego, CA, USA}
-      {Computer Vision and Machine Learning Engineer}{Jun 2023 -- Aug 2023}
+      {Computer Vision and Machine Learning Engineering Intern}{Jun 2023 -- Aug 2023}
       \resumeSubHeadingList
           \resumeItem{\textbullet\ Built a U-Net semantic segmentation model for gigapixel pathology images (\textbf{$>$90\%} accuracy), replacing outsourced processing with \textbf{$\sim$15 min} in-house inference and avoiding up to \textbf{\$600k/year} in external spend.}
           \resumeItem{\textbullet\ Automated segmentation and morphology measurement of kidney organoids in whole-slide images with \textbf{$<$3\%} error.}
@@ -106,7 +111,7 @@ AI/ML research scientist at the Chan Zuckerberg Biohub working on generative mod
 
   \resumeSubheading
       {University of La Sabana}{Chia, Colombia}
-      {Mechanical Engineering Professor}{Jan 2018 -- Dec 2021}
+      {Mechanical Engineering Lecturer}{Jan 2018 -- Dec 2021}
       \resumeSubHeadingList
           \resumeItem{\textbullet\ Designed embedded control (C, LabVIEW) for a mechanical ventilator deployed in \textbf{400+} units during COVID-19, supporting regulatory approval; led a RoboCup 2019 team to the Community Shield final.}
           \resumeItem{\textbullet\ Taught programming, robotics, control, and machine learning; supervised 12 undergraduate theses.}
